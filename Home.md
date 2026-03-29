@@ -12,3 +12,6 @@ Notwithstadingthat we search for its equivalent.
 - [Wrapper on C++](https://www.reddit.com/r/cpp_questions/comments/ycbifi/what_is_a_wrapper_class_within_the_c_context_and/?tl=es-419)
 
 We know, we are working on C. However, this post help us to remember the concept of a wrapper which as been seen on previous semesters.
+
+- [Hash Table separate chaining Video](https://youtu.be/T9gct6Dx-jo?si=VajUxZ3o43FfzI47)
+This video help us to understand this technique. 
