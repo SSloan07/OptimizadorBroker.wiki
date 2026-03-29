@@ -14,4 +14,5 @@ Notwithstadingthat we search for its equivalent.
 We know, we are working on C. However, this post help us to remember the concept of a wrapper which as been seen on previous semesters.
 
 - [Hash Table separate chaining Video](https://youtu.be/T9gct6Dx-jo?si=VajUxZ3o43FfzI47)
+
 This video help us to understand this technique. 
