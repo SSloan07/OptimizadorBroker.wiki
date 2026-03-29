@@ -24,3 +24,6 @@ Here a video about B+ Trees which allow us to understand what is a B++ tree, why
 - [MIT Class about Trees and B Trees](https://youtu.be/TOb1tuEZ2X4?si=Vt5YriWE_lQCXUus) 
 
 This is a video that help us to clarify some concepts about trees. 
+
+- [B+ Tree explanation with sources found on internet](https://github.com/user-attachments/assets/e6da187d-54d4-4d34-9fdb-60ac6b19b90d)
+
