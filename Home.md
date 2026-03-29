@@ -20,3 +20,7 @@ This video help us to understand this technique.
 - [B+ Trees explanation](https://youtu.be/o_2psWN8k_c?si=iHRh4dKx1KTbnG2D) 
 
 Here a video about B+ Trees which allow us to understand what is a B++ tree, why it is important as a data structured on real world applications and how does it actually works. 
+
+- [MIT Class about Trees and B Trees](https://youtu.be/TOb1tuEZ2X4?si=Vt5YriWE_lQCXUus) 
+
+This is a video that help us to clarify some concepts about trees. 
