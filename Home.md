@@ -16,3 +16,7 @@ We know, we are working on C. However, this post help us to remember the concept
 - [Hash Table separate chaining Video](https://youtu.be/T9gct6Dx-jo?si=VajUxZ3o43FfzI47)
 
 This video help us to understand this technique. 
+
+- [B+ Trees explanation](https://youtu.be/o_2psWN8k_c?si=iHRh4dKx1KTbnG2D) 
+
+Here a video about B+ Trees which allow us to understand what is a B++ tree, why it is important as a data structured on real world applications and how does it actually works. 
